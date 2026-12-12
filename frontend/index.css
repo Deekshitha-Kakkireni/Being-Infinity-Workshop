@@ -3,6 +3,7 @@ h1{
 }
 body{
     background-color:navajowhite;
+    margin: 0;
 }
 .card{
     border-style: solid;
@@ -31,4 +32,19 @@ body{
 }
 button:hover{
     background-color:lightgreen;
+}
+.navbar{
+    border: 2px solid black;
+    text-align: center;
+    padding: 20px;  
+    background-color:lightyellow;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+}
+.navbar a:hover{
+    background-color:chocolate;
 }
